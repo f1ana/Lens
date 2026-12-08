@@ -6,7 +6,7 @@ import { fixture, open, seedOf } from '../../helpers'
 
 const OFFICIAL_931 = { version: 'Dewey Bravo (9.3.1)', git_commit: 'f0599f9' }
 
-it('knows the 9.3.0 and 9.3.1 releases by their tagged commits', () => {
+it('knows the 9.3 releases by their tagged commits', () => {
   expect(releases).toContainEqual({
     version: '9.3.0',
     name: 'Dewey Alpha',
@@ -16,6 +16,11 @@ it('knows the 9.3.0 and 9.3.1 releases by their tagged commits', () => {
     version: '9.3.1',
     name: 'Dewey Bravo',
     commit: 'f0599f96f8d442f26d0fa1c5cedafddacd56633f',
+  })
+  expect(releases).toContainEqual({
+    version: '9.3.2',
+    name: 'Dewey Charlie',
+    commit: '682e2695c1e6d52cec35a6ff558f5361957fdaec',
   })
 })
 
@@ -54,7 +59,7 @@ describe('identifyBuild', () => {
   it('cannot judge a version newer than the newest known release', () => {
     expect(
       identifyBuild({
-        version: 'Dewey Charlie (9.3.2)',
+        version: 'Dewey Delta (9.3.3)',
         git_commit: '1234567',
       }),
     ).toEqual({ kind: 'unverified' })

@@ -8,5 +8,10 @@
     "version": "9.3.1",
     "name": "Dewey Bravo",
     "commit": "f0599f96f8d442f26d0fa1c5cedafddacd56633f"
+  },
+  {
+    "version": "9.3.2",
+    "name": "Dewey Charlie",
+    "commit": "682e2695c1e6d52cec35a6ff558f5361957fdaec"
   }
 ]
