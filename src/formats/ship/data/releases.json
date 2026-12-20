@@ -13,5 +13,10 @@
     "version": "9.3.2",
     "name": "Dewey Charlie",
     "commit": "682e2695c1e6d52cec35a6ff558f5361957fdaec"
+  },
+  {
+    "version": "9.3.3",
+    "name": "Dewey Delta",
+    "commit": "f78e25d8cedb516540a3205fd508b743ae7d49d5"
   }
 ]
