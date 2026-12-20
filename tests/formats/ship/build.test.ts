@@ -22,6 +22,11 @@ it('knows the 9.3 releases by their tagged commits', () => {
     name: 'Dewey Charlie',
     commit: '682e2695c1e6d52cec35a6ff558f5361957fdaec',
   })
+  expect(releases).toContainEqual({
+    version: '9.3.3',
+    name: 'Dewey Delta',
+    commit: 'f78e25d8cedb516540a3205fd508b743ae7d49d5',
+  })
 })
 
 describe('identifyBuild', () => {
@@ -59,7 +64,7 @@ describe('identifyBuild', () => {
   it('cannot judge a version newer than the newest known release', () => {
     expect(
       identifyBuild({
-        version: 'Dewey Delta (9.3.3)',
+        version: 'Dewey Echo (9.3.4)',
         git_commit: '1234567',
       }),
     ).toEqual({ kind: 'unverified' })
